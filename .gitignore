@@ -1,0 +1,36 @@
+# Filename patterns for the git software to ignore (if they exist).
+
+# Binary compiled code
+*.o
+*.obj
+*.exe
+*.dll
+*.dylib
+*.so
+*.lib
+*.a
+*.class
+*.jar
+*.pyc
+*.pyo
+*.bin
+*.wasm
+
+# Temporary files
+*.tmp
+*.temp
+*~
+*.swp
+*.swo
+*.swn
+*.bak
+*.orig
+.DS_Store
+Thumbs.db
+*.log
+*.cache
+*.pid
+*.lock
+
+# Private files (explicitly excluded from version control)
+*.private
