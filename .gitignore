@@ -34,3 +34,64 @@ Thumbs.db
 
 # Private files (explicitly excluded from version control)
 *.private
+
+# Exclude multimedia container files from accidental commit.
+# Video containers
+*.avi
+*.mpg
+*.mpeg
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.flv
+*.f4v
+*.ogv
+*.ogm
+*.wmv
+*.asf
+*.ts
+*.mts
+*.m2ts
+*.vob
+*.evo
+*.3gp
+*.3g2
+*.rm
+*.rmvb
+*.divx
+*.xvid
+*.amv
+*.mxf
+*.mpv
+*.m4v
+*.svi
+*.viv
+*.drc
+*.roq
+*.nsv
+
+# Audio containers
+*.mp3
+*.aac
+*.wav
+*.flac
+*.ogg
+*.wma
+*.m4a
+*.aiff
+*.alac
+*.opus
+*.ra
+*.mid
+*.midi
+*.ape
+*.ac3
+*.dts
+*.au
+*.snd
+*.pcm
+
+# Animated/image-based
+*.gif
+*.apng
